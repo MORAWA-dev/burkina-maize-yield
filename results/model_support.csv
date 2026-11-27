@@ -1,0 +1,16 @@
+split,size,sum,cutoff
+joint_test,27,23,7
+spatial_test,54,46,7
+temporal_test,107,88,7
+train,180,169,7
+validation,36,30,7
+joint_test,27,23,9
+spatial_test,54,31,9
+temporal_test,107,89,9
+train,180,166,9
+validation,36,30,9
+joint_test,27,23,11
+spatial_test,54,50,11
+temporal_test,107,91,11
+train,180,169,11
+validation,36,34,11

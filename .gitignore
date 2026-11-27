@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.partial
+*.qgz~
+.DS_Store
+models/
+data/monthly_*.csv
+data/harveststat_v1.2.*
